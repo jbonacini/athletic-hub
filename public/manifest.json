@@ -1,0 +1,16 @@
+{
+  "short_name": "ATHLETICHUB",
+  "name": "ATHLETIC HUB - Pro Performance Sports",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#060913",
+  "theme_color": "#00F2FE",
+  "display": "standalone",
+  "orientation": "portrait"
+}
